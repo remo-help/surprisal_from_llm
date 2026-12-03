@@ -1,3 +1,12 @@
+# [Depreceated]
+## This code is no longer under development and has some known issues
+If you need to extract surprisal values from models, I recommend Alok Sathe's excellent surprisal library: https://github.com/aalok-sathe/surprisal
+
+
+
+
+
+
 # surprisal_from_llm
 A library for extracting surprisal values from transformers at scale.
 
